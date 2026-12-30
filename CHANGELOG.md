@@ -2,6 +2,10 @@
 
 The newest version is first. Numbers are major.minor.patch: patch for fixes, minor for something new, major when something works differently.
 
+## 1.0.1 (December 30, 2026)
+
+- The app's name is now written FileHarbor. Nothing else changed.
+
 ## 1.0.0 (December 30, 2026)
 
 The first release.

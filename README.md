@@ -1,10 +1,10 @@
 <img src="icon.png" alt="" width="80">
 
-# Fileharbor
+# FileHarbor
 
 **Your files in Amazon S3, Google Cloud and Azure, in one place, with every version.**
 
-### [Download Fileharbor for Windows](https://github.com/jsheld/fileharbor/releases/latest/download/Fileharbor-Setup.exe)
+### [Download FileHarbor for Windows](https://github.com/jsheld/fileharbor/releases/latest/download/Fileharbor-Setup.exe)
 
 Windows 10 or 11, 64-bit. About 38 MB.
 
@@ -17,7 +17,7 @@ This page holds the releases and their documents. What changed in each version i
 
 ## Update
 
-Fileharbor tells you when there is a newer version. Close it, then download and open the new file. Your settings and sign-ins stay.
+FileHarbor tells you when there is a newer version. Close it, then download and open the new file. Your settings and sign-ins stay.
 
 ## Remove
 
